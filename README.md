@@ -18,25 +18,35 @@
 
 ## Table of Contents
 
-- [Install](#install)
-- [Configuration](#configuration)
-  - [Examples](#examples)
-  - [Options](#options)
-    - [Default Esbuild Options](#default-esbuild-options)
-    - [Packager Options](#packager-options)
-    - [Watch Options](#watch-options)
-- [Supported Runtimes](#supported-runtimes)
-- [Advanced Configuration](#advanced-configuration)
-  - [Including Extra Files](#including-extra-files)
-  - [External Dependencies](#external-dependencies)
-  - [Esbuild Plugins](#esbuild-plugins)
-- [Usage](#usage)
-  - [Automatic Compilation](#automatic-compilation)
-  - [Serverless Offline](#serverless-offline)
-    - [Serverless Dynamodb Local](#serverless-dynamodb-local)
-  - [Invoke Local](#invoke-local)
-- [External Tools](#external-tools)
-- [Contributors](#contributors)
+- [💨 serverless-esbuild](#-serverless-esbuild)
+  - [Features](#features)
+  - [Table of Contents](#table-of-contents)
+  - [Install](#install)
+  - [Configuration](#configuration)
+    - [Examples](#examples)
+    - [Options](#options)
+      - [Default Esbuild Options](#default-esbuild-options)
+      - [Packager Options](#packager-options)
+      - [Watch Options](#watch-options)
+      - [Function Options](#function-options)
+  - [Supported Runtimes](#supported-runtimes)
+    - [AWS](#aws)
+    - [Google](#google)
+    - [Azure](#azure)
+    - [Non-Node functions](#non-node-functions)
+  - [Advanced Configuration](#advanced-configuration)
+    - [Config file](#config-file)
+    - [Including Extra Files](#including-extra-files)
+    - [External Dependencies](#external-dependencies)
+    - [Esbuild Plugins](#esbuild-plugins)
+  - [Usage](#usage)
+    - [Automatic compilation](#automatic-compilation)
+    - [Specify a custom entrypoint for a function](#specify-a-custom-entrypoint-for-a-function)
+    - [Serverless Offline](#serverless-offline)
+      - [Serverless Dynamodb Local](#serverless-dynamodb-local)
+    - [Invoke Local](#invoke-local)
+  - [External Tools](#external-tools)
+  - [Contributors](#contributors)
 
 ## Install
 
@@ -137,6 +147,7 @@ This plugin will automatically set the esbuild `target` for the following suppor
 
 | Runtime      | Target   |
 | ------------ | -------- |
+| `nodejs24.x` | `node24` |
 | `nodejs22.x` | `node22` |
 | `nodejs20.x` | `node20` |
 | `nodejs18.x` | `node18` |
